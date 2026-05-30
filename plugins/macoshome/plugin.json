@@ -1,0 +1,6 @@
+{
+    "id": "macoshome",
+    "name": "macOS Widget Panel",
+    "description": "A complete macOS-style widget panel with clock, calendar, battery, music, and system stats",
+    "anchor": "center"
+}

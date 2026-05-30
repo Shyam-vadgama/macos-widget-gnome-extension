@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="desktop-widgets">
+    <schema id="org.gnome.shell.extensions.desktop-widgets" path="/org/gnome/shell/extensions/desktop-widgets/">
+        <key name="profiles-json" type="s">
+            <default>'{ "activeProfileId": "default", "profiles": { "default": { "name": "Default", "positionMode": "grid", "gridColumns": 6, "gridRows": 4, "widgets": [ { "type": "macoshome", "uuid": "macos-home-default", "gridCol": 5, "gridRow": 0, "anchor": "top-right", "config": { "timeFormat": "HH:mm", "dateFormat": "EEEE, MMMM d", "style": { "background": false, "backgroundColor": "", "backgroundOpacity": 0, "border": false, "borderColor": "", "borderOpacity": 0, "borderWidth": 0, "borderRadius": 0, "boxShadow": false, "padding": 0, "margin": 0, "textShadow": false, "fontSize": 0, "fontWeight": "", "fontColor": "", "fontOpacity": 0, "letterSpacing": 0 } } } ] } } }'</default>
+            <summary>Profiles JSON</summary>
+            <description>Stores all profiles and widget configurations.</description>
+        </key>
+    </schema>
+</schemalist>

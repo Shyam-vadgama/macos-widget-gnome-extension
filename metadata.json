@@ -1,0 +1,16 @@
+{
+    "description": "A premium macOS-style desktop widget system. Bring beautiful frosted-glass widgets to your GNOME desktop with clock, calendar, and system information panels.\n\nBased on the Desktop Widgets framework.\n\nExtension Homepage:\nhttps://github.com/NiffirgkcaJ/desktop-widgets",
+    "name": "macOS Desktop Widgets",
+    "shell-version": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50"
+    ],
+    "url": "https://github.com/NiffirgkcaJ/desktop-widgets",
+    "uuid": "macos-widgets@opencode.desktop",
+    "version": 1,
+    "settings-schema": "org.gnome.shell.extensions.desktop-widgets",
+    "textdomain": "desktop-widgets"
+}
